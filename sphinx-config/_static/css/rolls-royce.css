@@ -1,0 +1,114 @@
+/* Rolls-Royce presentation theme for the ProgPy documentation.
+   Branding layer only - upstream NASA ProgPy content and attribution are unchanged. */
+
+:root {
+    --rr-blue: #10069F;
+    --rr-white: #FFFFFF;
+    --rr-black: #111111;
+    --rr-grey: #F2F2F4;
+    --rr-border: #E5E5EA;
+    --pst-color-primary: var(--rr-blue);
+    --pst-color-link: var(--rr-blue);
+    --pst-color-link-hover: var(--rr-blue);
+    --pst-color-inline-code: var(--rr-blue);
+    --pst-font-family-base: "Inter", "Montserrat", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --pst-font-family-heading: var(--pst-font-family-base);
+}
+
+body,
+.bd-main,
+.bd-content {
+    font-family: var(--pst-font-family-base);
+    color: var(--rr-black);
+    background-color: var(--rr-white);
+}
+
+h1, h2, h3, h4, h5, h6,
+.bd-content h1, .bd-content h2, .bd-content h3 {
+    font-family: var(--pst-font-family-heading);
+    color: var(--rr-blue);
+    letter-spacing: -0.01em;
+}
+
+/* White top nav with the logo top-left */
+.bd-header,
+.bd-navbar,
+header.navbar {
+    background-color: var(--rr-white) !important;
+    border-bottom: 1px solid var(--rr-border);
+    box-shadow: none;
+}
+
+.bd-sidebar,
+.bd-sidebar-primary,
+.bd-sidebar-secondary {
+    background-color: var(--rr-white);
+    border-right: 1px solid var(--rr-border);
+}
+
+.bd-sidebar img.logo,
+.navbar-brand img {
+    max-width: 190px;
+    padding: 0.5rem 0;
+}
+
+a, a:visited {
+    color: var(--rr-blue);
+}
+
+a:hover {
+    color: var(--rr-blue);
+    text-decoration: underline;
+}
+
+.bd-content .toctree-wrapper > ul > li > a,
+nav.bd-links li > a.current,
+nav.bd-links li > a:hover {
+    color: var(--rr-blue);
+}
+
+/* Uppercase pill-shaped outline CTA buttons */
+.btn, .sd-btn, a.reference.internal.rr-cta {
+    border: 1px solid var(--rr-blue);
+    border-radius: 999px;
+    color: var(--rr-blue) !important;
+    background: transparent;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.78rem;
+    padding: 0.55rem 1.4rem;
+}
+
+.btn:hover, .sd-btn:hover, a.reference.internal.rr-cta:hover {
+    background: var(--rr-blue);
+    color: var(--rr-white) !important;
+    text-decoration: none;
+}
+
+/* Airy surfaces */
+div.admonition, .admonition, div.highlight, pre {
+    background-color: var(--rr-grey);
+    border: 1px solid var(--rr-border);
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+div.admonition > .admonition-title,
+.admonition > .admonition-title {
+    background-color: var(--rr-blue) !important;
+    color: var(--rr-white) !important;
+}
+
+table.docutils th {
+    background-color: var(--rr-grey);
+    color: var(--rr-black);
+    border-bottom: 1px solid var(--rr-border);
+}
+
+.bd-content {
+    padding-top: 1.5rem;
+}
+
+.center {
+    text-align: center;
+}

@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.abspath("."))
 
 # -- Project information -----------------------------------------------------
 
-project = "ProgPy Python Packages"
+project = "Rolls-Royce Engine Health Monitor (ProgPy)"
 copyright = "2021 United States Government as represented by the Administrator of the National Aeronautics and Space Administration.  All Rights Reserved."
 author = "Chris Teubert, Katelyn Jarvis, Matteo Corbetta, Chetan Kulkarni, Portia Banerjee, Jason Watkins, and Matthew Daigle"
 
@@ -82,16 +82,17 @@ html_theme = "sphinx_book_theme"
 # so a file named "default.css" will overwrite the builtin "default.css".
 
 # Set sphinx logo
-html_logo = "_static/software_name.png"
-html_favicon = "_static/nasa_logo.ico"
+html_logo = "_static/rolls-royce-logo.png"
+html_favicon = "_static/rolls-royce-logo.ico"
 
 html_css_files = [
     "css/custom.css",
+    "css/rolls-royce.css",
 ]
 
 html_static_path = ["_static"]
 html_theme_options = {
-    "description": "Python packages aiding research and development in prognostics and health management",
+    "description": "Rolls-Royce branded demonstration of NASA ProgPy: aero-engine health monitoring and remaining useful life",
 }
 
 github_username = "nasa"

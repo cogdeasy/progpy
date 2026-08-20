@@ -1,0 +1,7 @@
+# Rolls-Royce Engine Health Monitor dashboard theme
+[theme]
+primaryColor = "#10069F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F2F4"
+textColor = "#111111"
+font = "sans serif"
