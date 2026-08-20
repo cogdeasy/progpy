@@ -67,6 +67,8 @@ def predict_engine(
     estimator = UnscentedKalmanFilter(
         model,
         x0,
+        t0=float(cycles[0]),
+        dt=1.0,
         Q=np.diag([PROCESS_NOISE_HEALTH, PROCESS_NOISE_RATE]),
         R=np.diag([MEASUREMENT_NOISE]),
     )
