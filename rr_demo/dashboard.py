@@ -135,11 +135,9 @@ for column, (label, value) in zip(columns, metrics):
 st.write("")
 left, right = st.columns(2)
 with left:
-    st.pyplot(
-        plots.degradation_figure(forecast, fleet.source), use_container_width=True
-    )
+    st.pyplot(plots.degradation_figure(forecast, fleet.source), width="stretch")
 with right:
-    st.pyplot(plots.rul_distribution_figure(forecast), use_container_width=True)
+    st.pyplot(plots.rul_distribution_figure(forecast), width="stretch")
 
 st.markdown(
     f"Inspection performed at cycle **{forecast.inspection_cycle}**; the engine actually ran "

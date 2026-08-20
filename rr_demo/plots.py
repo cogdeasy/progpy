@@ -60,8 +60,8 @@ def degradation_figure(forecast: EngineForecast, source: str = "") -> plt.Figure
 
     ax.set_xlabel("Flight cycles")
     ax.set_ylabel("Engine health index (1 = new, 0 = removal)")
-    ax.set_ylim(-0.15, 1.25)
-    ax.legend(loc="lower left", ncols=2)
+    ax.set_ylim(-0.15, 1.45)
+    ax.legend(loc="upper right", ncols=2, framealpha=0.95)
 
     footer = (
         f"Predicted RUL {forecast.rul_mean:.0f} cycles "
