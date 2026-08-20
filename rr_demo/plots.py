@@ -105,8 +105,9 @@ def fleet_figure(forecasts: list[EngineForecast]) -> plt.Figure:
     order = sorted(forecasts, key=lambda f: f.rul_mean)
     positions = np.arange(len(order))
     means = np.array([f.rul_mean for f in order])
-    lower = means - np.array([f.rul_lower for f in order])
-    upper = np.array([f.rul_upper for f in order]) - means
+    # Clipped because a skewed RUL distribution can put the mean outside the percentiles.
+    lower = np.clip(means - np.array([f.rul_lower for f in order]), 0.0, None)
+    upper = np.clip(np.array([f.rul_upper for f in order]) - means, 0.0, None)
 
     ax.barh(positions, means, color=RR_BLUE, height=0.55, label="Predicted RUL")
     ax.errorbar(

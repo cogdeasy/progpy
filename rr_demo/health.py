@@ -51,6 +51,8 @@ class HealthIndexModel:
 
 def fit_health_index(fleet_frame: pd.DataFrame) -> HealthIndexModel:
     """Fit the health index on run-to-failure histories (health 1 at entry, 0 at failure)."""
+    # Entry/failure levels are read off the first and last cycles of each unit.
+    fleet_frame = fleet_frame.sort_values(["unit", "cycle"]).reset_index(drop=True)
     sensors = [s for s in TREND_SENSORS if s in fleet_frame.columns]
     usable = [s for s in sensors if fleet_frame[s].std() > 1e-9]
     features = fleet_frame[usable].to_numpy(dtype=float)
