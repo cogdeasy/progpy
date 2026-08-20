@@ -113,3 +113,6 @@ ex.pickle
 model_save_json.txt
 
 model_save_pkl.pkl
+
+# Rolls-Royce Engine Health Monitor demo output
+rr_demo_output/

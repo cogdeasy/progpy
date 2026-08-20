@@ -10,6 +10,30 @@ The NASA Prognostic Package (ProgPy) is a python prognostics framework focused o
 
 ProgPy combines NASAs prog_models and prog_algs packages into a single python package, for simplicity and clarity.
 
+## Rolls-Royce Engine Health Monitor (demo)
+<img src="rr_demo/assets/rolls-royce-logo.png" width="120" alt="Rolls-Royce" />
+
+A Rolls-Royce branded demonstration of aero-engine health monitoring and remaining useful life (RUL) prediction, built on NASA ProgPy and the NASA C-MAPSS turbofan engine degradation dataset. See [`rr_demo/`](rr_demo/).
+
+```bash
+pip install -e '.[datadriven]'
+pip install matplotlib pandas requests streamlit
+
+# Command line demo - writes Rolls-Royce themed charts to ./rr_demo_output
+python -m rr_demo
+
+# Pick engine units / dataset / output directory
+python -m rr_demo --dataset FD001 --units 1 2 3 --output-dir rr_demo_output
+
+# Force the offline synthetic fleet (no network required)
+python -m rr_demo --offline
+
+# Dashboard: Rolls-Royce header, engine unit selector, RUL chart
+streamlit run rr_demo/dashboard.py
+```
+
+The C-MAPSS dataset is downloaded on first run and cached in `~/.cache/rr_engine_health_monitor`; if it is unavailable the demo falls back to ProgPy's dataset loader and then to a built-in synthetic fleet so it always runs offline. Prognostics are performed with ProgPy's `UnscentedKalmanFilter` and `MonteCarlo` predictor over a turbofan gas-path degradation model. The Rolls-Royce branding is a presentation layer only; all NASA ProgPy code, licences, and attribution are unchanged.
+
 ## Installation 
 `pip3 install progpy`
 
@@ -28,6 +52,7 @@ Here is the directory structure for the github repository
 `src/progpy/` - The prognostics python package<br />
 `examples/` - Example Python scripts using progpy<br />
 `tests/` - Tests for progpy<br />
+`rr_demo/` - Rolls-Royce branded turbofan engine health monitoring demo<br />
 `README.md` - The readme (this file)<br />
 `prog_model_template.py` - Template for Prognostics Model<br />
 `state_estimator_template.py` - Template for State Estimators<br />

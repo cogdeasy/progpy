@@ -1,10 +1,14 @@
-ProgPy Prognostics Python Packages 
-=============================================================
+Rolls-Royce Engine Health Monitor - ProgPy Prognostics Python Packages
+======================================================================
 
 .. raw:: html
 
     <iframe src="https://ghbtns.com/github-btn.html?user=nasa&repo=progpy&type=star&count=true&size=large" frameborder="0" scrolling="0" width="170" height="30" title="GitHub"></iframe>
     <br />
+
+This documentation set is shipped with the :ref:`Rolls-Royce Engine Health Monitor`, a
+branded demonstration of aero-engine health monitoring and remaining useful life
+prediction over the NASA C-MAPSS turbofan degradation dataset.
 
 NASA's ProgPy is an open-sourced python package supporting research and development of prognostics and health management and predictive maintenance tools. It implements architectures and common functionality of prognostics, supporting researchers and practitioners. The ProgPy package is a combination of the original prog_models and prog_algs packages.
 
@@ -19,6 +23,7 @@ ProgPy documentation is split into three senctions described below.
    :hidden:
    :glob:
 
+   rr_demo
    guide
    api_ref
    troubleshooting
